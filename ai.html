@@ -328,6 +328,67 @@
   </div>
 </section>
 
+<section class="sec sec--dark">
+  <div class="sec-in">
+    <div class="pdlc-head">
+      <span class="eyebrow rise" style="margin-bottom:1.25rem">Data vs. findings vs. insights</span>
+      <h2 class="rise">Access isn't understanding. <em>Analysis</em> is what earns trust.</h2>
+      <p class="rise" data-d="1">The governance question is one half of trust: who's allowed to see what. The other half is what you actually hand people once they can. Nikki Anderson has a distinction for UX research that I think applies just as well to every AI feature sitting on top of data. <strong>Data, findings, and insights aren't interchangeable</strong>, and most AI products stop one or two rungs too early.</p>
+    </div>
+    <div class="pdlc-grid">
+      <div class="pdlc-card rise">
+        <span class="num">01 · Data · Zero analysis</span>
+        <h3>Raw observations</h3>
+        <p>Logs, notes, survey answers, rows. <em>"6 users looked for Money transfer under Payments; 4 found it on their dashboard."</em> True, but it hands <strong>all of the thinking</strong> back to the person reading it.</p>
+      </div>
+      <div class="pdlc-card rise" data-d="1">
+        <span class="num">02 · Findings · Some analysis</span>
+        <h3>What happened</h3>
+        <p>A pattern across the data. <em>"60% of users struggled to find Money transfer, often confusing it with Payments."</em> Better, but it still leaves the reader to work out <strong>why it matters and what to do</strong>.</p>
+      </div>
+      <div class="pdlc-card rise" data-d="2">
+        <span class="num">03 · Insights · Full analysis</span>
+        <h3>What happened, why, so what</h3>
+        <p><em>"Navigation labels don't match people's mental model for moving money. Prioritising Transfer Money could make the task faster and more intuitive."</em> A <strong>non-prescriptive opportunity</strong>, with the reasoning visible.</p>
+      </div>
+    </div>
+    <p class="rise" data-d="3" style="color:var(--cream-2);font-size:0.95rem;max-width:62ch;margin-top:2rem">The test Nikki uses is the 3W: <strong>What happened</strong> (observed behaviour), <strong>Why</strong> (beliefs, expectations, triggers), and <strong>Consequence</strong> (impact, risk, opportunity). It's a research framework. <em>It's also the cleanest spec I've seen for what an AI answer should contain.</em></p>
+    <p class="rise" data-d="4" style="color:var(--cream-2);font-size:0.8rem;max-width:62ch;margin-top:1rem;font-family:var(--mono)">Source: Nikki Anderson's data / findings / insights guide, <a href="https://lnkd.in/p/eQCy9_HG" target="_blank" rel="noopener" style="color:inherit;border-bottom:1px solid var(--orange)">as shared by Vitaly Friedman</a>. Ladder diagram after NN/g.</p>
+  </div>
+</section>
+
+<section class="sec sec--light">
+  <div class="sec-in stance-grid">
+    <div class="rise">
+      <span class="eyebrow" style="margin-bottom:1.25rem">Why this matters for AI products</span>
+      <h2>An AI that dumps data on you isn't helping. It's <em>outsourcing</em> the hard part.</h2>
+      <p>A lot of AI-powered features today are very fast data retrieval wearing a conversational costume. Ask a question, get a table, a chart, or a confident paragraph that restates the numbers. It feels like an answer. Then you realise you're still the one who has to spot the pattern, work out the cause, and decide whether any of it matters. <span class="hl">The model did the easy part and handed you the expensive part.</span></p>
+      <p>My background is in behavioural psychology, and this is where it earns its keep. Every rung of that ladder an interface skips becomes work the user does in their head: holding numbers in working memory, comparing them, inferring causes, weighing consequences. That's cognitive load, and people under cognitive load make two predictable moves. They either stop engaging, or they <strong>accept whatever the system said</strong> because checking it is too much effort. Neither is trust. The first is abandonment, the second is over-reliance, and both are failure modes.</p>
+      <p>Real trust is calibrated: people know when to lean on the system and when to push back. You only get there when the system shows its reasoning at the right level. Not raw rows, not an unexplained verdict, but <em>what happened, why we think so, and what it might mean</em>, with the evidence one click away for anyone who wants to check.</p>
+    </div>
+    <div class="rise" data-d="1">
+      <div class="pull">Trust isn't built by showing people more data. It's built by doing the analysis they'd have had to do themselves, and showing your work.</div>
+      <p>The flip side is that analysis is also where AI is most likely to be wrong. A finding is checkable; an insight is an argument. So the design job isn't to make the AI sound more certain, it's to make its reasoning <strong>legible enough to disagree with</strong>. That's the same standard I'd hold a researcher to in a stakeholder readout.</p>
+    </div>
+  </div>
+  <div class="sec-in">
+    <div class="belief-grid">
+      <div class="belief-col rise">
+        <h3>Lead with the "so what"</h3>
+        <p>Open with the insight, not the dataset. <strong>Stakeholders and users want consequences, not counts.</strong> <em>The data is the appendix, and it should always be one tap away.</em></p>
+      </div>
+      <div class="belief-col rise" data-d="1">
+        <h3>Separate what from why</h3>
+        <p>Label what was observed versus what's being inferred. <strong>Blurring a finding into an insight is how confident nonsense gets shipped.</strong> <em>People can only calibrate trust in claims they can tell apart.</em></p>
+      </div>
+      <div class="belief-col rise" data-d="2">
+        <h3>Suggest, don't prescribe</h3>
+        <p>An insight frames an opportunity; it doesn't make the decision. <strong>Keep the human's judgment in the loop</strong>, especially when the stakes are money, health, or someone else's data. <em>That's where trust is actually decided.</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
 </div>
 
 <div class="ai-panel" id="panel-hand-offs-loops" role="tabpanel">

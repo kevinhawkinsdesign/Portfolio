@@ -422,3 +422,19 @@ If you read one thing, read the AIDE article.
 | [Designing for intelligence (AIDE)](https://axdesigners.medium.com/designing-for-intelligence-reimagining-the-double-diamond-in-the-age-of-ai-7335be659a19) | Reimagining the Double Diamond in the age of AI. |
 | [Gen AI design process (UX Planet)](https://uxplanet.org/gen-ai-design-process-rethinking-the-traditional-approach-for-next-gen-ux-5363c8dea4d7) | Rethinking the traditional approach for next-gen UX. |
 | [How product designers can use AI](https://medium.com/@abieastwell/how-product-designers-can-use-ai-to-enhance-their-workload-be4d00537f0d) | Practical ways to enhance your workload. |
+
+## Learn AI evals
+
+Link: https://kevinthecreator.com/ai.html#res-evals
+
+Evals are test suites for software that behaves differently every time you run it. You write goldens (realistic input and output examples) and a rubric (the checklist a good answer passes), have people or an LLM judge score the outputs across hundreds of runs, then feed what real users surface back into both. Engineers own the pipeline. The people who know users best should be shaping what "good" means.
+
+| Resource | What it's for | Type |
+|---|---|---|
+| [AI Evals Lab, by Sophie Benjamin](https://evals-lab.com/) | Learn evals by building one: an interactive tool for PMs and designers, from scoping to exporting goldens and a rubric, then testing how well an LLM judge applies it. | Start here, free |
+| [AI Evals for Designers](https://www.aiuxdesign.guide/guides/ai-evals-for-designers/what-an-eval-is-and-why-it-matters) | A beginner course for designers who have never run an eval. | Course, free |
+| [AI evaluation for UX content designers, by Alice Chen](https://uxcontent.com/ai-evaluation-content-design/) | Rubrics vs. quick taste tests, and writing criteria for readability, accessible language and tone. | Article |
+| [Designing AI evaluations, by Zachary Proser](https://zackproser.com/blog/designing-ai-evaluations) | A long-form walkthrough of designing evals for any model-powered feature. | Deep dive |
+| [How to evaluate an LLM system (Thoughtworks)](https://www.thoughtworks.com/insights/blog/generative-ai/how-to-evaluate-an-LLM-system) | Why evals matter, ground truth, and choosing metrics. | Guide |
+| [Demystifying evals for AI agents (Anthropic)](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) | Testing multi-step agents, grading outcomes, reading transcripts. | Article |
+| [AI evals skill, by Refound AI](https://github.com/RefoundAI/lenny-skills/tree/main/skills/ai-evals) | Agent skill for rubrics, test cases and failure analysis. `npx skills add refoundai/lenny-skills --skill ai-evals` | Skill |

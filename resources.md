@@ -431,8 +431,8 @@ Evals are test suites for software that behaves differently every time you run i
 
 | Resource | What it's for | Type |
 |---|---|---|
-| [AI Evals Lab, by Sophie Benjamin](https://evals-lab.com/) | Learn evals by building one: an interactive tool for PMs and designers, from scoping to exporting goldens and a rubric, then testing how well an LLM judge applies it. | Start here, free |
-| [AI Evals for Designers](https://www.aiuxdesign.guide/guides/ai-evals-for-designers/what-an-eval-is-and-why-it-matters) | A beginner course for designers who have never run an eval. | Course, free |
+| [AI Evals Lab, by Sophie Benjamin](https://evals-lab.com/) | Learn evals by building one: an interactive tool for PMs and designers, from scoping to exporting goldens and a rubric, then testing how well an LLM judge applies it. Also hosts her AI evals skill. | Start here, free; skill |
+| [AI Evals for Designers](https://www.aiuxdesign.guide/guides/ai-evals-for-designers) | A beginner course for designers who have never run an eval. | Course, free |
 | [AI evaluation for UX content designers, by Alice Chen](https://uxcontent.com/ai-evaluation-content-design/) | Rubrics vs. quick taste tests, and writing criteria for readability, accessible language and tone. | Article |
 | [Designing AI evaluations, by Zachary Proser](https://zackproser.com/blog/designing-ai-evaluations) | A long-form walkthrough of designing evals for any model-powered feature. | Deep dive |
 | [How to evaluate an LLM system (Thoughtworks)](https://www.thoughtworks.com/insights/blog/generative-ai/how-to-evaluate-an-LLM-system) | Why evals matter, ground truth, and choosing metrics. | Guide |

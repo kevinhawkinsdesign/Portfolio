@@ -87,6 +87,14 @@
   .ai-soon h2 { font-size: clamp(1.8rem,3.6vw,2.8rem); letter-spacing:-0.04em; margin: 0.5rem 0 0.75rem; max-width: 16ch; }
   .ai-soon p { color: var(--ink-2); font-size: 1.05rem; }
 
+  .dfi-figure { max-width: 860px; margin: 0 0 3rem; }
+  .dfi-figure svg { width: 100%; height: auto; display: block; }
+  .dfi-h { font-family: var(--display); font-size: 30px; font-weight: 600; letter-spacing: -0.02em; fill: var(--cream); }
+  .dfi-s { font-family: var(--sans); font-size: 18px; fill: var(--cream-2); }
+  .dfi-s--on { fill: #fff; }
+  .dfi-a { font-family: var(--serif); font-style: italic; font-size: 22px; fill: var(--cream-2); }
+  .dfi-a--on { fill: var(--orange, #FF7A45); }
+  .dfi-figure figcaption { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.03em; color: var(--cream-2); margin-top: 0.85rem; }
   .diagram-figure { max-width: 420px; margin: 0 auto 3rem; text-align: center; }
   .diagram-figure img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line-l); box-shadow: 0 24px 60px -24px rgba(0,0,0,0.25); }
   .diagram-figure figcaption { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.03em; color: var(--ink-3); margin-top: 0.85rem; }
@@ -335,6 +343,48 @@
       <h2 class="rise">Access isn't understanding. <em>Analysis</em> is what earns trust.</h2>
       <p class="rise" data-d="1">The governance question is one half of trust: who's allowed to see what. The other half is what you actually hand people once they can. Nikki Anderson has a distinction for UX research that I think applies just as well to every AI feature sitting on top of data. <strong>Data, findings, and insights aren't interchangeable</strong>, and most AI products stop one or two rungs too early.</p>
     </div>
+    <figure class="dfi-figure rise" data-d="1">
+      <svg viewBox="0 0 800 440" role="img" aria-labelledby="dfi-title dfi-desc">
+        <title id="dfi-title">Data vs. Findings vs. Insights</title>
+        <desc id="dfi-desc">Three nested panels stepping down and to the right. Data: single-observation points, zero analysis. Findings: patterns in collected data, some analysis. Insights: non-prescriptive recommendations, full analysis.</desc>
+        <!-- Data -->
+        <rect x="40" y="24" width="720" height="346" rx="16" fill="#141216" stroke="rgba(246,241,232,0.35)" stroke-width="2"/>
+        <text x="155" y="78" text-anchor="middle" class="dfi-h">Data</text>
+        <text x="155" y="106" text-anchor="middle" class="dfi-s">Single-observation</text>
+        <text x="155" y="128" text-anchor="middle" class="dfi-s">points</text>
+        <g transform="translate(95,200)">
+          <rect x="0" y="0" width="120" height="90" fill="rgba(246,241,232,0.06)"/>
+          <path d="M2 0 V88 H120" fill="none" stroke="#F6F1E8" stroke-width="3"/>
+          <circle cx="50" cy="48" r="4" fill="#F6F1E8"/>
+        </g>
+        <!-- Findings -->
+        <rect x="270" y="92" width="490" height="278" rx="14" fill="#3a1d10" stroke="rgba(246,241,232,0.35)" stroke-width="2"/>
+        <text x="385" y="142" text-anchor="middle" class="dfi-h">Findings</text>
+        <text x="385" y="170" text-anchor="middle" class="dfi-s">Patterns in</text>
+        <text x="385" y="192" text-anchor="middle" class="dfi-s">collected data</text>
+        <g transform="translate(325,226)">
+          <rect x="0" y="0" width="120" height="90" fill="rgba(246,241,232,0.06)"/>
+          <path d="M2 0 V88 H120" fill="none" stroke="#F6F1E8" stroke-width="3"/>
+          <polyline points="14,74 42,52 64,62 88,32 110,22" fill="none" stroke="#FF7A45" stroke-width="2.5"/>
+          <g fill="#F6F1E8"><circle cx="42" cy="52" r="3.5"/><circle cx="64" cy="62" r="3.5"/><circle cx="88" cy="32" r="3.5"/><circle cx="110" cy="22" r="3.5"/></g>
+        </g>
+        <!-- Insights -->
+        <rect x="500" y="150" width="260" height="220" rx="12" fill="#C7420C" stroke="rgba(246,241,232,0.5)" stroke-width="2"/>
+        <text x="630" y="198" text-anchor="middle" class="dfi-h">Insights</text>
+        <text x="630" y="226" text-anchor="middle" class="dfi-s dfi-s--on">Non-prescriptive</text>
+        <text x="630" y="248" text-anchor="middle" class="dfi-s dfi-s--on">recommendations</text>
+        <g transform="translate(630,305)" fill="none" stroke="#F6F1E8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+          <polygon points="0,-24 6.5,-8 23,-7.5 10,3 14.5,20 0,10.5 -14.5,20 -10,3 -23,-7.5 -6.5,-8"/>
+          <path d="M-34 -22 l-7 -5 M34 -22 l7 -5 M0 -32 v-7 M-30 18 l-7 4 M30 18 l7 4 M0 28 v8"/>
+        </g>
+        <!-- Axis -->
+        <path d="M155 370 v12 M385 370 v12 M630 370 v12" stroke="rgba(246,241,232,0.5)" stroke-width="2"/>
+        <text x="155" y="412" text-anchor="middle" class="dfi-a">Zero analysis</text>
+        <text x="385" y="412" text-anchor="middle" class="dfi-a">Some analysis</text>
+        <text x="630" y="412" text-anchor="middle" class="dfi-a dfi-a--on">Full analysis</text>
+      </svg>
+      <figcaption>Recreated from the NN/g "Data vs. Findings vs. Insights" diagram</figcaption>
+    </figure>
     <div class="pdlc-grid">
       <div class="pdlc-card rise">
         <span class="num">01 · Data · Zero analysis</span>

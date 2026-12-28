@@ -658,7 +658,7 @@ html .sec--dark :focus-visible, html .hero :focus-visible, html .foot :focus-vis
 
 /* Small icon links get a 44px tap area without moving anything */
 html .social-icons a { position: relative; }
-html .social-icons a::after { content: ''; position: absolute; inset: -10px; }
+html .social-icons a::after { content: ''; position: absolute; inset: -10px; height: auto; background: none; transition: none; }
 /* comfortable measure for long paragraphs and quotes */
 html .sec-in > p, html blockquote { max-width: 40em; }
 /* advising cards: the brand colour shows as a full border, not a stripe */

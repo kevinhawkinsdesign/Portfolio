@@ -24,7 +24,7 @@
 
   /* ---------- logo star: one spin and a fact per click ---------- */
   var facts = [
-    '70+ countries visited, and still hungry.',
+    '74 countries visited, and still hungry.',
     'Started out as a front-end engineer, then moved into design.',
     'Trained in behavioral psychology. Ask about defaults.',
     'Hosts supper clubs in Barcelona with rising chefs.',
